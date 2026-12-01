@@ -49,7 +49,8 @@ class swiggyAdmin(admin.ModelAdmin):
 
 
 # OUTPUT
-![alt text](<../Screenshot (37).png>)
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/6ee29463-f5b3-4bf5-abd1-1b5ad0f546b8" />
+
 
 
 ## RESULT
